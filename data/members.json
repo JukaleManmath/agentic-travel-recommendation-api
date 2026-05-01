@@ -1,0 +1,41 @@
+[
+  {
+    "member_id": "M001",
+    "name": "John Smith",
+    "loyalty_tier": "silver",
+    "partner_id": "BANK_OF_AMERICA",
+    "travel_history": [
+      {"destination": "Orlando",   "booking_type": "flight", "category": "family", "booked_at": "2024-11-01"},
+      {"destination": "Las Vegas", "booking_type": "hotel",  "category": "city",   "booked_at": "2024-08-01"},
+      {"destination": "Miami",     "booking_type": "flight", "category": "beach",  "booked_at": "2024-06-01"},
+      {"destination": "Orlando",   "booking_type": "hotel",  "category": "family", "booked_at": "2024-03-01"},
+      {"destination": "Cancun",    "booking_type": "hotel",  "category": "beach",  "booked_at": "2023-12-01"}
+    ]
+  },
+  {
+    "member_id": "M002",
+    "name": "Sarah Lee",
+    "loyalty_tier": "gold",
+    "partner_id": "CHASE_TRAVEL",
+    "travel_history": [
+      {"destination": "Paris",     "booking_type": "flight+hotel", "category": "city", "booked_at": "2024-10-01"},
+      {"destination": "London",    "booking_type": "flight+hotel", "category": "city", "booked_at": "2024-07-01"},
+      {"destination": "Tokyo",     "booking_type": "flight+hotel", "category": "city", "booked_at": "2024-05-01"},
+      {"destination": "New York",  "booking_type": "hotel",        "category": "city", "booked_at": "2024-02-01"},
+      {"destination": "Barcelona", "booking_type": "flight+hotel", "category": "city", "booked_at": "2023-11-01"}
+    ]
+  },
+  {
+    "member_id": "M003",
+    "name": "Mike Johnson",
+    "loyalty_tier": "platinum",
+    "partner_id": "AAA_MEMBERSHIP",
+    "travel_history": [
+      {"destination": "Maldives",  "booking_type": "hotel",        "category": "beach",  "booked_at": "2024-09-01"},
+      {"destination": "Dubai",     "booking_type": "flight+hotel", "category": "luxury", "booked_at": "2024-06-01"},
+      {"destination": "Santorini", "booking_type": "hotel",        "category": "luxury", "booked_at": "2024-04-01"},
+      {"destination": "Bahamas",   "booking_type": "cruise",       "category": "cruise", "booked_at": "2024-01-01"},
+      {"destination": "Bali",      "booking_type": "hotel",        "category": "beach",  "booked_at": "2023-10-01"}
+    ]
+  }
+]

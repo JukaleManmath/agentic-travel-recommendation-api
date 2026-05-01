@@ -1,0 +1,20 @@
+[
+  {
+    "partner_id": "BANK_OF_AMERICA",
+    "partner_name": "Bank of America Travel",
+    "recommendation_cap": 3,
+    "excluded_categories": ["cruise"]
+  },
+  {
+    "partner_id": "CHASE_TRAVEL",
+    "partner_name": "Chase Travel Portal",
+    "recommendation_cap": null,
+    "excluded_categories": []
+  },
+  {
+    "partner_id": "AAA_MEMBERSHIP",
+    "partner_name": "AAA Member Travel",
+    "recommendation_cap": 5,
+    "excluded_categories": ["cruise", "business-class"]
+  }
+]

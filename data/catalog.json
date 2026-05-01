@@ -1,0 +1,14 @@
+[
+  {"id": "R001", "destination": "Bahamas",          "booking_type": "hotel",        "category": "beach",   "min_tier": "silver"},
+  {"id": "R002", "destination": "Cancun",           "booking_type": "hotel",        "category": "beach",   "min_tier": "silver"},
+  {"id": "R003", "destination": "Maldives",         "booking_type": "hotel",        "category": "beach",   "min_tier": "platinum"},
+  {"id": "R004", "destination": "Caribbean Cruise", "booking_type": "cruise",       "category": "cruise",  "min_tier": "silver"},
+  {"id": "R005", "destination": "Mediterranean",    "booking_type": "cruise",       "category": "cruise",  "min_tier": "gold"},
+  {"id": "R006", "destination": "Paris",            "booking_type": "flight+hotel", "category": "city",    "min_tier": "silver"},
+  {"id": "R007", "destination": "London",           "booking_type": "flight+hotel", "category": "city",    "min_tier": "silver"},
+  {"id": "R008", "destination": "Tokyo",            "booking_type": "flight+hotel", "category": "city",    "min_tier": "gold"},
+  {"id": "R009", "destination": "Dubai",            "booking_type": "flight+hotel", "category": "luxury",  "min_tier": "platinum"},
+  {"id": "R010", "destination": "Orlando",          "booking_type": "flight",       "category": "family",  "min_tier": "silver"},
+  {"id": "R011", "destination": "Las Vegas",        "booking_type": "hotel",        "category": "city",    "min_tier": "silver"},
+  {"id": "R012", "destination": "Santorini",        "booking_type": "hotel",        "category": "luxury",  "min_tier": "gold"}
+]

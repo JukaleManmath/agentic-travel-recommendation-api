@@ -1,0 +1,30 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=development
+      - LOG_LEVEL=INFO
+      - DATA_DIR=/app/data
+      - UPSTREAM_TIMEOUT_SECONDS=2.0
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  mcp:
+    build: .
+    command: python mcp/server.py
+    ports:
+      - "8001:8001"
+    environment:
+      - API_BASE_URL=http://api:8000
+      - MCP_PORT=8001
+      - LOG_LEVEL=INFO
+    depends_on:
+      api:
+        condition: service_healthy
